@@ -82,7 +82,7 @@ Then to connect a path to the group simply go in the object properties
 
 ![](https://i.imgur.com/H9bX4u9.png)
 
-Then check how many paths you want it to connect to and type what path.
+Then check how many paths you want it to connect to and type what path. (1 for first group added, 2 for second group, ect) 
 
 
 
