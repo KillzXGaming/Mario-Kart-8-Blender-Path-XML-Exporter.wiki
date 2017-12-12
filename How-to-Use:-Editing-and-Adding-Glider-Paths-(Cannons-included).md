@@ -16,7 +16,8 @@ For the last one you want to put below the ground so you are pulled back to the 
 ![](https://i.imgur.com/USGYwS3.png)
 
 
-Multiple glider sections!
+**Multiple glider sections**
+
 Select all the gliders you want to separate press M and add another glider section to another layer. 
 
 Example: Wuhu island having 2 of them. I deselect one of them and then press M and add to a new layer. 
