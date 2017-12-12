@@ -74,6 +74,17 @@ Lap number is always 0 for and only for the path at the starting line. You can h
 checkpoints simply prevent cheating. Set this to to 1, then 2, then 3, then 4 ect for every few amount of paths. 
 
 
+**Adding groups:**
+
+To separate paths into another group simply press "M" and add them to another layer. (It can be any layer)
+
+Then to connect a path to the group simply go in the object properties
+
+![](https://i.imgur.com/H9bX4u9.png)
+
+Then check how many paths you want it to connect to and type what path.
+
+
 
 ## Non Looped Lap Paths
 
