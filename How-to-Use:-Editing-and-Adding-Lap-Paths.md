@@ -6,10 +6,6 @@ For every track you will need to create Lap Paths.
 
 Import your custom track and make sure it's the right size. 
 
-
-
-We are going to setup our lap paths for Wuhu Island track. 
-
 Controls to take note before using this!!!
 * Shift + A - Mesh - Lap Path will give us a Lap Path!
 * G - Move
