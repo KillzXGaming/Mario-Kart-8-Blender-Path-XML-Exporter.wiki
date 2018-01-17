@@ -2,26 +2,13 @@ This tool is very simple and easy to use. I will explain each path type and how 
 
 
 ## **Lap Paths/Checkpoints**
-First for every track you will want to create Lap Paths. 
+For every track you will need to create Lap Paths. 
 
-How these work:
-If you are familiar with any Mario Kart game these work the same way! These are simply 2 planes which set the bounds for when Latiku grabs the player for falling. 
-
-![](https://i.imgur.com/efUhXzU.png)
-
-So in this example lets say i have 2 planes like this. The bounds would be like this
-
-![](https://i.imgur.com/9zLcSqW.png)
+Import your custom track and make sure it's the right size. 
 
 
-Where the cyan color is the boundaries. To get the best quality paths just add many so you cover a good portion of the track. I'll show a bit more in detail!
 
-
-So import your custom track and make sure it's the right size. 
-
-![](https://i.imgur.com/DUdlkc8.png)
-
-We are going to setup our lap paths for this simlpe track. 
+We are going to setup our lap paths for Wuhu Island track. 
 
 Controls to take note before using this!!!
 * Shift + A - Mesh - Lap Path will give us a Lap Path!
@@ -44,19 +31,21 @@ Shift + A - lamp - hemishpere and toggle into material mode.
 
 This will allow us to see our paths a bit better. 
 
-Creating paths is simple. So once you shift + A and create your lap path simply position the center of it right above the road. This will be where the player respawns if they fall. 
+Creating paths is simple. So once you shift + A and create your lap path simply position the center of it right above the road. The center will be where the player respawns if they fall. 
 
-![](https://i.imgur.com/NYOyvKK.png)
+![](https://i.imgur.com/SvNVMlx.png)
 
-To know it's facing the correct way, green is the front and red is the back. Have it always face green where players would go through. 
+The arrow shows the direction it is facing.
 
-Your first one will be at the starting line. Then CTRL + D and duplicate it and keep adding more till your whole track is filled up!
+The plane covers the entire road and the end points are simply the bounds latiku grabs the player from. The arrow is where the player will return if out of bounds and where they will face. (Will have that editable later)
 
 I suggest going into orthographic top down view to see all paths and see how much space they're covering. They should cover the entire road.
 
-![](https://i.imgur.com/eta58Vv.png)
+![](https://i.imgur.com/AbEbQd6.png)
 
+Space them out to be a bit close to each other. Ctrl + D and just keep duplicating them.
 
+Do this till the whole track has these boundaries. 
 
 
 Once you create your lap paths, select it and goto the objects tab.
