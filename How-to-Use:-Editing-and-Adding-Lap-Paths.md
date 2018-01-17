@@ -67,13 +67,9 @@ checkpoints simply prevent cheating. Set this to to 1, then 2, then 3, then 4 ec
 
 To separate paths into another group simply press "M" and add them to another layer. (It can be any layer)
 
-Then to connect a path to the group simply go in the object properties
+These currently connect in order. 
 
-![](https://i.imgur.com/H9bX4u9.png)
-
-Then check how many paths you want it to connect to and type what path. (1 for first group added, 2 for second group, ect) 
-
-
+Connecting to different groups is not possible ATM so you'll need to edit the XML with the Path and PT IDs.
 
 ## Non Looped Lap Paths
 
