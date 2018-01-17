@@ -50,7 +50,7 @@ Do this till the whole track has these boundaries.
 
 Once you create your lap paths, select it and goto the objects tab.
 
-![](https://i.imgur.com/btk0QGH.png)
+![](https://i.imgur.com/wslhq2W.png)
 
 
 This are settings for the path. You will not need to edit any of these normally besides 2 values:
