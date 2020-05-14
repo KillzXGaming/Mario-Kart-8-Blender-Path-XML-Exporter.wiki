@@ -1,6 +1,6 @@
 This part is really easy. File - Export - Mario Kart 8 XML Path Exporter
 
-Save it anywhere you'll remember. Then use a blank byaml, like [this](https://www.dropbox.com/s/v5b9bawqjfzjdhk/Basic%20BYAML.zip?dl=0)
+Save it anywhere you'll remember. Then use a blank byaml, like [this](https://drive.google.com/file/d/1LdTnAbEkZS_gGCaMHiq2NuAVmhQgwOVs/view?usp=sharing)
 
 Drag it over to [yamlconv](https://github.com/Chadderz121/yamlconv/releases) and it'll convert to XML. Open the XML in notepad ++ or similar. 
 
