@@ -7,3 +7,5 @@ Drag it over to [yamlconv](https://github.com/Chadderz121/yamlconv/releases) and
 With the other XML we made before with blender, open it and copy all the contents, then paste it all into the XML
 
 ![](https://i.imgur.com/8uQu35c.png)
+
+Finally drag the xml back to yaml and rename your byaml to course_muunt.byaml.
